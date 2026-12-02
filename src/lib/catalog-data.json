@@ -4601,13 +4601,13 @@
       "images": [
         {
           "type": "image",
-          "name": "01",
-          "src": "/images/-Mujer-/Pulseras%20de%20Mujer/Pulsera%20Virgen%20Guadalupe/01.png"
+          "name": "1",
+          "src": "/images/-Mujer-/Pulseras%20de%20Mujer/Pulsera%20Virgen%20Guadalupe/1.png"
         },
         {
           "type": "image",
-          "name": "02",
-          "src": "/images/-Mujer-/Pulseras%20de%20Mujer/Pulsera%20Virgen%20Guadalupe/02.png"
+          "name": "2",
+          "src": "/images/-Mujer-/Pulseras%20de%20Mujer/Pulsera%20Virgen%20Guadalupe/2.png"
         }
       ],
       "metadata": {
@@ -5108,7 +5108,7 @@
           "name": "Pulsera Virgen Guadalupe",
           "slug": "Pulsera Virgen Guadalupe",
           "count": 2,
-          "preview": "/images/-Mujer-/Pulseras%20de%20Mujer/Pulsera%20Virgen%20Guadalupe/01.png",
+          "preview": "/images/-Mujer-/Pulseras%20de%20Mujer/Pulsera%20Virgen%20Guadalupe/1.png",
           "metadata": {
             "price": 129900,
             "originalPrice": 129900
