@@ -4595,24 +4595,29 @@
         ]
       }
     },
-    "-Mujer-/Pulseras de Mujer/Pulsera Virgen Guadalupe": {
-      "name": "Pulsera Virgen Guadalupe",
+    "-Mujer-/Pulseras de Mujer/Pulsera virgen guadalupe": {
+      "name": "Pulsera virgen guadalupe",
       "subcategories": [],
       "images": [
         {
           "type": "image",
-          "name": "1",
-          "src": "/images/-Mujer-/Pulseras%20de%20Mujer/Pulsera%20Virgen%20Guadalupe/1.png"
+          "name": "01",
+          "src": "/images/-Mujer-/Pulseras%20de%20Mujer/Pulsera%20virgen%20guadalupe/01.png"
         },
         {
           "type": "image",
-          "name": "2",
-          "src": "/images/-Mujer-/Pulseras%20de%20Mujer/Pulsera%20Virgen%20Guadalupe/2.png"
+          "name": "02",
+          "src": "/images/-Mujer-/Pulseras%20de%20Mujer/Pulsera%20virgen%20guadalupe/02.png"
         }
       ],
       "metadata": {
-        "price": 129900,
-        "originalPrice": 129900
+        "originalPrice": 129900,
+        "variants": [
+          {
+            "label": "1/17cm",
+            "price": 129900
+          }
+        ]
       }
     },
     "-Mujer-/Pulseras de Mujer/Pulso Tenis Diamantes": {
@@ -5105,13 +5110,18 @@
         },
         {
           "type": "category",
-          "name": "Pulsera Virgen Guadalupe",
-          "slug": "Pulsera Virgen Guadalupe",
+          "name": "Pulsera virgen guadalupe",
+          "slug": "Pulsera virgen guadalupe",
           "count": 2,
-          "preview": "/images/-Mujer-/Pulseras%20de%20Mujer/Pulsera%20Virgen%20Guadalupe/1.png",
+          "preview": "/images/-Mujer-/Pulseras%20de%20Mujer/Pulsera%20virgen%20guadalupe/01.png",
           "metadata": {
-            "price": 129900,
-            "originalPrice": 129900
+            "originalPrice": 129900,
+            "variants": [
+              {
+                "label": "1/17cm",
+                "price": 129900
+              }
+            ]
           }
         },
         {

@@ -1,4 +1,9 @@
 {
-    "price": 129900,
-    "originalPrice": 129900
+    "originalPrice": 129900,
+    "variants": [
+        {
+            "label": "1/17cm",
+            "price": 129900
+        }
+    ]
 }
