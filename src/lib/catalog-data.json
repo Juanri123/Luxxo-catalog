@@ -4611,12 +4611,8 @@
         }
       ],
       "metadata": {
-        "originalPrice": 129900,
-        "variants": [
-          {
-            "price": 129900
-          }
-        ]
+        "price": 129900,
+        "originalPrice": 129900
       }
     },
     "-Mujer-/Pulseras de Mujer/Pulso Tenis Diamantes": {
@@ -5114,12 +5110,8 @@
           "count": 2,
           "preview": "/images/-Mujer-/Pulseras%20de%20Mujer/Pulsera%20Virgen%20Guadalupe/01.png",
           "metadata": {
-            "originalPrice": 129900,
-            "variants": [
-              {
-                "price": 129900
-              }
-            ]
+            "price": 129900,
+            "originalPrice": 129900
           }
         },
         {
