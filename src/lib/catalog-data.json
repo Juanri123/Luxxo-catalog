@@ -39,7 +39,7 @@
     {
       "name": "Dijes",
       "slug": "Dijes",
-      "imageCount": 143,
+      "imageCount": 155,
       "previewImage": "/images/Dijes/-Dije%20Virgen%20Esmeralda/01.png"
     },
     {
@@ -6079,6 +6079,26 @@
         "originalPrice": 129900
       }
     },
+    "Dijes/Dije Bolsa Dinero": {
+      "name": "Dije Bolsa Dinero",
+      "subcategories": [],
+      "images": [
+        {
+          "type": "image",
+          "name": "01",
+          "src": "/images/Dijes/Dije%20Bolsa%20Dinero/01.png"
+        },
+        {
+          "type": "image",
+          "name": "02",
+          "src": "/images/Dijes/Dije%20Bolsa%20Dinero/02.png"
+        }
+      ],
+      "metadata": {
+        "price": 129900,
+        "originalPrice": 129900
+      }
+    },
     "Dijes/Dije Caballo": {
       "name": "Dije Caballo",
       "subcategories": [],
@@ -6559,6 +6579,26 @@
         "originalPrice": 129900
       }
     },
+    "Dijes/Dije cruz 014": {
+      "name": "Dije cruz 014",
+      "subcategories": [],
+      "images": [
+        {
+          "type": "image",
+          "name": "01",
+          "src": "/images/Dijes/Dije%20cruz%20014/01.png"
+        },
+        {
+          "type": "image",
+          "name": "02",
+          "src": "/images/Dijes/Dije%20cruz%20014/02.png"
+        }
+      ],
+      "metadata": {
+        "price": 129900,
+        "originalPrice": 129900
+      }
+    },
     "Dijes/Dije Cruz Cuadros": {
       "name": "Dije Cruz Cuadros",
       "subcategories": [],
@@ -6914,6 +6954,26 @@
         "originalPrice": 109900
       }
     },
+    "Dijes/Dije Espada alada": {
+      "name": "Dije Espada alada",
+      "subcategories": [],
+      "images": [
+        {
+          "type": "image",
+          "name": "01",
+          "src": "/images/Dijes/Dije%20Espada%20alada/01.png"
+        },
+        {
+          "type": "image",
+          "name": "02",
+          "src": "/images/Dijes/Dije%20Espada%20alada/02.png"
+        }
+      ],
+      "metadata": {
+        "price": 129900,
+        "originalPrice": 129900
+      }
+    },
     "Dijes/Dije Estrella": {
       "name": "Dije Estrella",
       "subcategories": [],
@@ -6947,6 +7007,26 @@
           "type": "image",
           "name": "02",
           "src": "/images/Dijes/Dije%20Estrella%20De%20Mar/02.png"
+        }
+      ],
+      "metadata": {
+        "price": 129900,
+        "originalPrice": 129900
+      }
+    },
+    "Dijes/Dije fe": {
+      "name": "Dije fe",
+      "subcategories": [],
+      "images": [
+        {
+          "type": "image",
+          "name": "01",
+          "src": "/images/Dijes/Dije%20fe/01.png"
+        },
+        {
+          "type": "image",
+          "name": "02",
+          "src": "/images/Dijes/Dije%20fe/02.png"
         }
       ],
       "metadata": {
@@ -7304,6 +7384,26 @@
         "originalPrice": 119900
       }
     },
+    "Dijes/Dije Placa Cristo": {
+      "name": "Dije Placa Cristo",
+      "subcategories": [],
+      "images": [
+        {
+          "type": "image",
+          "name": "01",
+          "src": "/images/Dijes/Dije%20Placa%20Cristo/01.png"
+        },
+        {
+          "type": "image",
+          "name": "02",
+          "src": "/images/Dijes/Dije%20Placa%20Cristo/02.png"
+        }
+      ],
+      "metadata": {
+        "price": 129900,
+        "originalPrice": 129900
+      }
+    },
     "Dijes/Dije Placa Cristo Nacarada": {
       "name": "Dije Placa Cristo Nacarada",
       "subcategories": [],
@@ -7504,6 +7604,26 @@
         "originalPrice": 129900
       }
     },
+    "Dijes/Dije San Judas Tadeo": {
+      "name": "Dije San Judas Tadeo",
+      "subcategories": [],
+      "images": [
+        {
+          "type": "image",
+          "name": "01",
+          "src": "/images/Dijes/Dije%20San%20Judas%20Tadeo/01.png"
+        },
+        {
+          "type": "image",
+          "name": "02",
+          "src": "/images/Dijes/Dije%20San%20Judas%20Tadeo/02.png"
+        }
+      ],
+      "metadata": {
+        "price": 129900,
+        "originalPrice": 129900
+      }
+    },
     "Dijes/Dije V": {
       "name": "Dije V",
       "subcategories": [],
@@ -7583,6 +7703,17 @@
           "slug": "-Dije Virgen Esmeralda",
           "count": 2,
           "preview": "/images/Dijes/-Dije%20Virgen%20Esmeralda/01.png",
+          "metadata": {
+            "price": 129900,
+            "originalPrice": 129900
+          }
+        },
+        {
+          "type": "category",
+          "name": "Dije Bolsa Dinero",
+          "slug": "Dije Bolsa Dinero",
+          "count": 2,
+          "preview": "/images/Dijes/Dije%20Bolsa%20Dinero/01.png",
           "metadata": {
             "price": 129900,
             "originalPrice": 129900
@@ -7865,6 +7996,17 @@
         },
         {
           "type": "category",
+          "name": "Dije cruz 014",
+          "slug": "Dije cruz 014",
+          "count": 2,
+          "preview": "/images/Dijes/Dije%20cruz%20014/01.png",
+          "metadata": {
+            "price": 129900,
+            "originalPrice": 129900
+          }
+        },
+        {
+          "type": "category",
           "name": "Dije Cruz Cuadros",
           "slug": "Dije Cruz Cuadros",
           "count": 2,
@@ -8074,6 +8216,17 @@
         },
         {
           "type": "category",
+          "name": "Dije Espada alada",
+          "slug": "Dije Espada alada",
+          "count": 2,
+          "preview": "/images/Dijes/Dije%20Espada%20alada/01.png",
+          "metadata": {
+            "price": 129900,
+            "originalPrice": 129900
+          }
+        },
+        {
+          "type": "category",
           "name": "Dije Estrella",
           "slug": "Dije Estrella",
           "count": 2,
@@ -8089,6 +8242,17 @@
           "slug": "Dije Estrella De Mar",
           "count": 2,
           "preview": "/images/Dijes/Dije%20Estrella%20De%20Mar/01.png",
+          "metadata": {
+            "price": 129900,
+            "originalPrice": 129900
+          }
+        },
+        {
+          "type": "category",
+          "name": "Dije fe",
+          "slug": "Dije fe",
+          "count": 2,
+          "preview": "/images/Dijes/Dije%20fe/01.png",
           "metadata": {
             "price": 129900,
             "originalPrice": 129900
@@ -8294,6 +8458,17 @@
         },
         {
           "type": "category",
+          "name": "Dije Placa Cristo",
+          "slug": "Dije Placa Cristo",
+          "count": 2,
+          "preview": "/images/Dijes/Dije%20Placa%20Cristo/01.png",
+          "metadata": {
+            "price": 129900,
+            "originalPrice": 129900
+          }
+        },
+        {
+          "type": "category",
           "name": "Dije Placa Cristo Nacarada",
           "slug": "Dije Placa Cristo Nacarada",
           "count": 2,
@@ -8408,6 +8583,17 @@
           "slug": "Dije San Francisco De Asís",
           "count": 1,
           "preview": "/images/Dijes/Dije%20San%20Francisco%20De%20As%C3%ADs/01.jpg",
+          "metadata": {
+            "price": 129900,
+            "originalPrice": 129900
+          }
+        },
+        {
+          "type": "category",
+          "name": "Dije San Judas Tadeo",
+          "slug": "Dije San Judas Tadeo",
+          "count": 2,
+          "preview": "/images/Dijes/Dije%20San%20Judas%20Tadeo/01.png",
           "metadata": {
             "price": 129900,
             "originalPrice": 129900
