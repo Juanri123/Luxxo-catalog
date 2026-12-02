@@ -9,7 +9,7 @@
     {
       "name": "-Mujer-",
       "slug": "-Mujer-",
-      "imageCount": 136,
+      "imageCount": 138,
       "previewImage": "/images/-Mujer-/Cadenas%20de%20Mujer/Cadena%20Ancla%20Mujer/02.jpg"
     },
     {
@@ -4595,6 +4595,30 @@
         ]
       }
     },
+    "-Mujer-/Pulseras de Mujer/Pulsera Virgen Guadalupe": {
+      "name": "Pulsera Virgen Guadalupe",
+      "subcategories": [],
+      "images": [
+        {
+          "type": "image",
+          "name": "01",
+          "src": "/images/-Mujer-/Pulseras%20de%20Mujer/Pulsera%20Virgen%20Guadalupe/01.png"
+        },
+        {
+          "type": "image",
+          "name": "02",
+          "src": "/images/-Mujer-/Pulseras%20de%20Mujer/Pulsera%20Virgen%20Guadalupe/02.png"
+        }
+      ],
+      "metadata": {
+        "originalPrice": 129900,
+        "variants": [
+          {
+            "price": 129900
+          }
+        ]
+      }
+    },
     "-Mujer-/Pulseras de Mujer/Pulso Tenis Diamantes": {
       "name": "Pulso Tenis Diamantes",
       "subcategories": [],
@@ -5085,6 +5109,21 @@
         },
         {
           "type": "category",
+          "name": "Pulsera Virgen Guadalupe",
+          "slug": "Pulsera Virgen Guadalupe",
+          "count": 2,
+          "preview": "/images/-Mujer-/Pulseras%20de%20Mujer/Pulsera%20Virgen%20Guadalupe/01.png",
+          "metadata": {
+            "originalPrice": 129900,
+            "variants": [
+              {
+                "price": 129900
+              }
+            ]
+          }
+        },
+        {
+          "type": "category",
           "name": "Pulso Tenis Diamantes",
           "slug": "Pulso Tenis Diamantes",
           "count": 3,
@@ -5148,7 +5187,7 @@
           "type": "category",
           "name": "Pulseras de Mujer",
           "slug": "Pulseras de Mujer",
-          "count": 58,
+          "count": 60,
           "preview": "/images/-Mujer-/Pulseras%20de%20Mujer/Pulsera%20Ancla%20Mujer/02.jpg"
         }
       ],
