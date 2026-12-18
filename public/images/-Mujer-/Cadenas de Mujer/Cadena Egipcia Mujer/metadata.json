@@ -2,6 +2,7 @@
     "originalPrice": 159900,
     "variants": [
         {
+            "isHidden": "true",
             "label": "3mm/40cm",
             "price": 154900
         },

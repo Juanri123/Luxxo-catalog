@@ -3,13 +3,13 @@
     {
       "name": "-Hombre-",
       "slug": "-Hombre-",
-      "imageCount": 110,
+      "imageCount": 102,
       "previewImage": "/images/-Hombre-/Cadenas%20de%20Hombre/-Cadena%20Cartier%20Hombre/01.jpg"
     },
     {
       "name": "-Mujer-",
       "slug": "-Mujer-",
-      "imageCount": 138,
+      "imageCount": 128,
       "previewImage": "/images/-Mujer-/Cadenas%20de%20Mujer/Cadena%20Ancla%20Mujer/02.jpg"
     },
     {
@@ -39,7 +39,7 @@
     {
       "name": "Dijes",
       "slug": "Dijes",
-      "imageCount": 155,
+      "imageCount": 151,
       "previewImage": "/images/Dijes/-Dije%20Virgen%20Esmeralda/01.png"
     },
     {
@@ -198,31 +198,6 @@
         ]
       }
     },
-    "-Hombre-/Cadenas de Hombre/Cadena Chinesca PREMIUM Hombre": {
-      "name": "Cadena Chinesca PREMIUM Hombre",
-      "subcategories": [],
-      "images": [
-        {
-          "type": "image",
-          "name": "01",
-          "src": "/images/-Hombre-/Cadenas%20de%20Hombre/Cadena%20Chinesca%20PREMIUM%20Hombre/01.jpg"
-        },
-        {
-          "type": "image",
-          "name": "02",
-          "src": "/images/-Hombre-/Cadenas%20de%20Hombre/Cadena%20Chinesca%20PREMIUM%20Hombre/02.jpg"
-        }
-      ],
-      "metadata": {
-        "originalPrice": 299900,
-        "variants": [
-          {
-            "label": "6mm/65cm",
-            "price": 299900
-          }
-        ]
-      }
-    },
     "-Hombre-/Cadenas de Hombre/Cadena Clip Hombre": {
       "name": "Cadena Clip Hombre",
       "subcategories": [],
@@ -366,36 +341,6 @@
           {
             "label": "6mm/65cm",
             "price": 299900
-          }
-        ]
-      }
-    },
-    "-Hombre-/Cadenas de Hombre/Cadena Entrelazada Hombre": {
-      "name": "Cadena Entrelazada Hombre",
-      "subcategories": [],
-      "images": [
-        {
-          "type": "image",
-          "name": "01",
-          "src": "/images/-Hombre-/Cadenas%20de%20Hombre/Cadena%20Entrelazada%20Hombre/01.png"
-        },
-        {
-          "type": "image",
-          "name": "02",
-          "src": "/images/-Hombre-/Cadenas%20de%20Hombre/Cadena%20Entrelazada%20Hombre/02.png"
-        }
-      ],
-      "metadata": {
-        "originalPrice": 179900,
-        "variants": [
-          {
-            "label": "4mm/65cm",
-            "price": 179900
-          },
-          {
-            "isHidden": true,
-            "label": "6mm/65cm",
-            "price": 199900
           }
         ]
       }
@@ -679,11 +624,11 @@
         }
       ],
       "metadata": {
-        "originalPrice": 179900,
+        "originalPrice": 239900,
         "variants": [
           {
             "label": "4mm/65cm",
-            "price": 179900
+            "price": 239900
           }
         ]
       }
@@ -793,11 +738,11 @@
         }
       ],
       "metadata": {
-        "originalPrice": 159900,
+        "originalPrice": 199900,
         "variants": [
           {
             "label": "2mm/60cm",
-            "price": 159900
+            "price": 199900
           }
         ]
       }
@@ -1067,22 +1012,6 @@
         },
         {
           "type": "category",
-          "name": "Cadena Chinesca PREMIUM Hombre",
-          "slug": "Cadena Chinesca PREMIUM Hombre",
-          "count": 2,
-          "preview": "/images/-Hombre-/Cadenas%20de%20Hombre/Cadena%20Chinesca%20PREMIUM%20Hombre/01.jpg",
-          "metadata": {
-            "originalPrice": 299900,
-            "variants": [
-              {
-                "label": "6mm/65cm",
-                "price": 299900
-              }
-            ]
-          }
-        },
-        {
-          "type": "category",
           "name": "Cadena Clip Hombre",
           "slug": "Cadena Clip Hombre",
           "count": 2,
@@ -1169,27 +1098,6 @@
               {
                 "label": "6mm/65cm",
                 "price": 299900
-              }
-            ]
-          }
-        },
-        {
-          "type": "category",
-          "name": "Cadena Entrelazada Hombre",
-          "slug": "Cadena Entrelazada Hombre",
-          "count": 2,
-          "preview": "/images/-Hombre-/Cadenas%20de%20Hombre/Cadena%20Entrelazada%20Hombre/01.png",
-          "metadata": {
-            "originalPrice": 179900,
-            "variants": [
-              {
-                "label": "4mm/65cm",
-                "price": 179900
-              },
-              {
-                "isHidden": true,
-                "label": "6mm/65cm",
-                "price": 199900
               }
             ]
           }
@@ -1363,11 +1271,11 @@
           "count": 2,
           "preview": "/images/-Hombre-/Cadenas%20de%20Hombre/Cadena%20Ovalo%20Hombre/01.jpg",
           "metadata": {
-            "originalPrice": 179900,
+            "originalPrice": 239900,
             "variants": [
               {
                 "label": "4mm/65cm",
-                "price": 179900
+                "price": 239900
               }
             ]
           }
@@ -1441,11 +1349,11 @@
           "count": 2,
           "preview": "/images/-Hombre-/Cadenas%20de%20Hombre/Cadena%20Singapur%20Hombre/01.jpg",
           "metadata": {
-            "originalPrice": 159900,
+            "originalPrice": 199900,
             "variants": [
               {
                 "label": "2mm/60cm",
-                "price": 159900
+                "price": 199900
               }
             ]
           }
@@ -1565,31 +1473,6 @@
       ],
       "images": []
     },
-    "-Hombre-/Pulseras de Hombre/Pulsera Bloques Hombre": {
-      "name": "Pulsera Bloques Hombre",
-      "subcategories": [],
-      "images": [
-        {
-          "type": "image",
-          "name": "02",
-          "src": "/images/-Hombre-/Pulseras%20de%20Hombre/Pulsera%20Bloques%20Hombre/02.jpg"
-        },
-        {
-          "type": "image",
-          "name": "03",
-          "src": "/images/-Hombre-/Pulseras%20de%20Hombre/Pulsera%20Bloques%20Hombre/03.png"
-        }
-      ],
-      "metadata": {
-        "originalPrice": 149900,
-        "variants": [
-          {
-            "label": "5mm/20cm",
-            "price": 149900
-          }
-        ]
-      }
-    },
     "-Hombre-/Pulseras de Hombre/Pulsera Cartier Hombre": {
       "name": "Pulsera Cartier Hombre",
       "subcategories": [],
@@ -1672,31 +1555,6 @@
         ]
       }
     },
-    "-Hombre-/Pulseras de Hombre/Pulsera Chinesca PREMIUM Hombre": {
-      "name": "Pulsera Chinesca PREMIUM Hombre",
-      "subcategories": [],
-      "images": [
-        {
-          "type": "image",
-          "name": "01",
-          "src": "/images/-Hombre-/Pulseras%20de%20Hombre/Pulsera%20Chinesca%20PREMIUM%20Hombre/01.png"
-        },
-        {
-          "type": "image",
-          "name": "02",
-          "src": "/images/-Hombre-/Pulseras%20de%20Hombre/Pulsera%20Chinesca%20PREMIUM%20Hombre/02.jpg"
-        }
-      ],
-      "metadata": {
-        "originalPrice": 179900,
-        "variants": [
-          {
-            "label": "6mm/20cm",
-            "price": 179900
-          }
-        ]
-      }
-    },
     "-Hombre-/Pulseras de Hombre/Pulsera Cubana Hombre": {
       "name": "Pulsera Cubana Hombre",
       "subcategories": [],
@@ -1713,7 +1571,7 @@
         }
       ],
       "metadata": {
-        "originalPrice": 129900,
+        "originalPrice": 139900,
         "variants": [
           {
             "label": "3mm/20cm",
@@ -2034,22 +1892,6 @@
       "subcategories": [
         {
           "type": "category",
-          "name": "Pulsera Bloques Hombre",
-          "slug": "Pulsera Bloques Hombre",
-          "count": 2,
-          "preview": "/images/-Hombre-/Pulseras%20de%20Hombre/Pulsera%20Bloques%20Hombre/02.jpg",
-          "metadata": {
-            "originalPrice": 149900,
-            "variants": [
-              {
-                "label": "5mm/20cm",
-                "price": 149900
-              }
-            ]
-          }
-        },
-        {
-          "type": "category",
           "name": "Pulsera Cartier Hombre",
           "slug": "Pulsera Cartier Hombre",
           "count": 2,
@@ -2105,28 +1947,12 @@
         },
         {
           "type": "category",
-          "name": "Pulsera Chinesca PREMIUM Hombre",
-          "slug": "Pulsera Chinesca PREMIUM Hombre",
-          "count": 2,
-          "preview": "/images/-Hombre-/Pulseras%20de%20Hombre/Pulsera%20Chinesca%20PREMIUM%20Hombre/01.png",
-          "metadata": {
-            "originalPrice": 179900,
-            "variants": [
-              {
-                "label": "6mm/20cm",
-                "price": 179900
-              }
-            ]
-          }
-        },
-        {
-          "type": "category",
           "name": "Pulsera Cubana Hombre",
           "slug": "Pulsera Cubana Hombre",
           "count": 2,
           "preview": "/images/-Hombre-/Pulseras%20de%20Hombre/Pulsera%20Cubana%20Hombre/01.jpg",
           "metadata": {
-            "originalPrice": 129900,
+            "originalPrice": 139900,
             "variants": [
               {
                 "label": "3mm/20cm",
@@ -2338,15 +2164,15 @@
           "type": "category",
           "name": "Cadenas de Hombre",
           "slug": "Cadenas de Hombre",
-          "count": 73,
+          "count": 69,
           "preview": "/images/-Hombre-/Cadenas%20de%20Hombre/-Cadena%20Cartier%20Hombre/01.jpg"
         },
         {
           "type": "category",
           "name": "Pulseras de Hombre",
           "slug": "Pulseras de Hombre",
-          "count": 37,
-          "preview": "/images/-Hombre-/Pulseras%20de%20Hombre/Pulsera%20Bloques%20Hombre/02.jpg"
+          "count": 33,
+          "preview": "/images/-Hombre-/Pulseras%20de%20Hombre/Pulsera%20Cartier%20Hombre/01.jpg"
         }
       ],
       "images": []
@@ -2724,37 +2550,13 @@
         "originalPrice": 159900,
         "variants": [
           {
+            "isHidden": "true",
             "label": "3mm/40cm",
             "price": 154900
           },
           {
             "label": "3mm/45cm",
             "price": 159900
-          }
-        ]
-      }
-    },
-    "-Mujer-/Cadenas de Mujer/Cadena Entrelazada Mujer": {
-      "name": "Cadena Entrelazada Mujer",
-      "subcategories": [],
-      "images": [
-        {
-          "type": "image",
-          "name": "01",
-          "src": "/images/-Mujer-/Cadenas%20de%20Mujer/Cadena%20Entrelazada%20Mujer/01.png"
-        },
-        {
-          "type": "image",
-          "name": "05",
-          "src": "/images/-Mujer-/Cadenas%20de%20Mujer/Cadena%20Entrelazada%20Mujer/05.jpg"
-        }
-      ],
-      "metadata": {
-        "originalPrice": 129900,
-        "variants": [
-          {
-            "label": "4mm/45cm",
-            "price": 129900
           }
         ]
       }
@@ -2988,56 +2790,6 @@
         ]
       }
     },
-    "-Mujer-/Cadenas de Mujer/Cadena Ojos Mujer": {
-      "name": "Cadena Ojos Mujer",
-      "subcategories": [],
-      "images": [
-        {
-          "type": "image",
-          "name": "01",
-          "src": "/images/-Mujer-/Cadenas%20de%20Mujer/Cadena%20Ojos%20Mujer/01.png"
-        },
-        {
-          "type": "image",
-          "name": "02",
-          "src": "/images/-Mujer-/Cadenas%20de%20Mujer/Cadena%20Ojos%20Mujer/02.png"
-        }
-      ],
-      "metadata": {
-        "originalPrice": 239900,
-        "variants": [
-          {
-            "label": "3mm/45cm",
-            "price": 239900
-          }
-        ]
-      }
-    },
-    "-Mujer-/Cadenas de Mujer/Cadena Roma Mujer 4mm": {
-      "name": "Cadena Roma Mujer 4mm",
-      "subcategories": [],
-      "images": [
-        {
-          "type": "image",
-          "name": "01",
-          "src": "/images/-Mujer-/Cadenas%20de%20Mujer/Cadena%20Roma%20Mujer%204mm/01.png"
-        },
-        {
-          "type": "image",
-          "name": "03",
-          "src": "/images/-Mujer-/Cadenas%20de%20Mujer/Cadena%20Roma%20Mujer%204mm/03.png"
-        }
-      ],
-      "metadata": {
-        "originalPrice": 169900,
-        "variants": [
-          {
-            "label": "4mm/45cm",
-            "price": 169900
-          }
-        ]
-      }
-    },
     "-Mujer-/Cadenas de Mujer/Cadena Rustica Mujer": {
       "name": "Cadena Rustica Mujer",
       "subcategories": [],
@@ -3263,31 +3015,6 @@
         ]
       }
     },
-    "-Mujer-/Cadenas de Mujer/Cadena VC Trébol Verde Mujer - Ref106": {
-      "name": "Cadena VC Trébol Verde Mujer - Ref106",
-      "subcategories": [],
-      "images": [
-        {
-          "type": "image",
-          "name": "01",
-          "src": "/images/-Mujer-/Cadenas%20de%20Mujer/Cadena%20VC%20Tr%C3%A9bol%20Verde%20Mujer%20-%20Ref106/01.png"
-        },
-        {
-          "type": "image",
-          "name": "04",
-          "src": "/images/-Mujer-/Cadenas%20de%20Mujer/Cadena%20VC%20Tr%C3%A9bol%20Verde%20Mujer%20-%20Ref106/04.png"
-        }
-      ],
-      "metadata": {
-        "originalPrice": 149900,
-        "variants": [
-          {
-            "label": "1mm/45cm",
-            "price": 149900
-          }
-        ]
-      }
-    },
     "-Mujer-/Cadenas de Mujer/Cadena Veneciana Mujer": {
       "name": "Cadena Veneciana Mujer",
       "subcategories": [],
@@ -3329,11 +3056,11 @@
         }
       ],
       "metadata": {
-        "originalPrice": 109900,
+        "originalPrice": 129900,
         "variants": [
           {
             "label": "1mm/45cm",
-            "price": 109900
+            "price": 129900
           }
         ]
       }
@@ -3579,28 +3306,13 @@
             "originalPrice": 159900,
             "variants": [
               {
+                "isHidden": "true",
                 "label": "3mm/40cm",
                 "price": 154900
               },
               {
                 "label": "3mm/45cm",
                 "price": 159900
-              }
-            ]
-          }
-        },
-        {
-          "type": "category",
-          "name": "Cadena Entrelazada Mujer",
-          "slug": "Cadena Entrelazada Mujer",
-          "count": 2,
-          "preview": "/images/-Mujer-/Cadenas%20de%20Mujer/Cadena%20Entrelazada%20Mujer/01.png",
-          "metadata": {
-            "originalPrice": 129900,
-            "variants": [
-              {
-                "label": "4mm/45cm",
-                "price": 129900
               }
             ]
           }
@@ -3755,38 +3467,6 @@
         },
         {
           "type": "category",
-          "name": "Cadena Ojos Mujer",
-          "slug": "Cadena Ojos Mujer",
-          "count": 2,
-          "preview": "/images/-Mujer-/Cadenas%20de%20Mujer/Cadena%20Ojos%20Mujer/01.png",
-          "metadata": {
-            "originalPrice": 239900,
-            "variants": [
-              {
-                "label": "3mm/45cm",
-                "price": 239900
-              }
-            ]
-          }
-        },
-        {
-          "type": "category",
-          "name": "Cadena Roma Mujer 4mm",
-          "slug": "Cadena Roma Mujer 4mm",
-          "count": 2,
-          "preview": "/images/-Mujer-/Cadenas%20de%20Mujer/Cadena%20Roma%20Mujer%204mm/01.png",
-          "metadata": {
-            "originalPrice": 169900,
-            "variants": [
-              {
-                "label": "4mm/45cm",
-                "price": 169900
-              }
-            ]
-          }
-        },
-        {
-          "type": "category",
           "name": "Cadena Rustica Mujer",
           "slug": "Cadena Rustica Mujer",
           "count": 2,
@@ -3931,22 +3611,6 @@
         },
         {
           "type": "category",
-          "name": "Cadena VC Trébol Verde Mujer - Ref106",
-          "slug": "Cadena VC Trébol Verde Mujer - Ref106",
-          "count": 2,
-          "preview": "/images/-Mujer-/Cadenas%20de%20Mujer/Cadena%20VC%20Tr%C3%A9bol%20Verde%20Mujer%20-%20Ref106/01.png",
-          "metadata": {
-            "originalPrice": 149900,
-            "variants": [
-              {
-                "label": "1mm/45cm",
-                "price": 149900
-              }
-            ]
-          }
-        },
-        {
-          "type": "category",
           "name": "Cadena Veneciana Mujer",
           "slug": "Cadena Veneciana Mujer",
           "count": 2,
@@ -3968,11 +3632,11 @@
           "count": 2,
           "preview": "/images/-Mujer-/Cadenas%20de%20Mujer/Cadena%20%C3%81tomo%20Mujer%201%20mm/01.png",
           "metadata": {
-            "originalPrice": 109900,
+            "originalPrice": 129900,
             "variants": [
               {
                 "label": "1mm/45cm",
-                "price": 109900
+                "price": 129900
               }
             ]
           }
@@ -4246,31 +3910,6 @@
           {
             "label": "2mm/17cm",
             "price": 119900
-          }
-        ]
-      }
-    },
-    "-Mujer-/Pulseras de Mujer/Pulsera Lazo Rosa Mujer": {
-      "name": "Pulsera Lazo Rosa Mujer",
-      "subcategories": [],
-      "images": [
-        {
-          "type": "image",
-          "name": "01",
-          "src": "/images/-Mujer-/Pulseras%20de%20Mujer/Pulsera%20Lazo%20Rosa%20Mujer/01.jpg"
-        },
-        {
-          "type": "image",
-          "name": "02",
-          "src": "/images/-Mujer-/Pulseras%20de%20Mujer/Pulsera%20Lazo%20Rosa%20Mujer/02.jpg"
-        }
-      ],
-      "metadata": {
-        "originalPrice": 129900,
-        "variants": [
-          {
-            "label": "3mm/17cm",
-            "price": 129900
           }
         ]
       }
@@ -4886,22 +4525,6 @@
         },
         {
           "type": "category",
-          "name": "Pulsera Lazo Rosa Mujer",
-          "slug": "Pulsera Lazo Rosa Mujer",
-          "count": 2,
-          "preview": "/images/-Mujer-/Pulseras%20de%20Mujer/Pulsera%20Lazo%20Rosa%20Mujer/01.jpg",
-          "metadata": {
-            "originalPrice": 129900,
-            "variants": [
-              {
-                "label": "3mm/17cm",
-                "price": 129900
-              }
-            ]
-          }
-        },
-        {
-          "type": "category",
           "name": "Pulsera Mujer FND Verde - Ref034",
           "slug": "Pulsera Mujer FND Verde - Ref034",
           "count": 2,
@@ -5182,14 +4805,14 @@
           "type": "category",
           "name": "Cadenas de Mujer",
           "slug": "Cadenas de Mujer",
-          "count": 78,
+          "count": 70,
           "preview": "/images/-Mujer-/Cadenas%20de%20Mujer/Cadena%20Ancla%20Mujer/02.jpg"
         },
         {
           "type": "category",
           "name": "Pulseras de Mujer",
           "slug": "Pulseras de Mujer",
-          "count": 60,
+          "count": 58,
           "preview": "/images/-Mujer-/Pulseras%20de%20Mujer/Pulsera%20Ancla%20Mujer/02.jpg"
         }
       ],
@@ -6229,26 +5852,6 @@
         "originalPrice": 119900
       }
     },
-    "Dijes/Dije Corazón Esmeralda": {
-      "name": "Dije Corazón Esmeralda",
-      "subcategories": [],
-      "images": [
-        {
-          "type": "image",
-          "name": "01",
-          "src": "/images/Dijes/Dije%20Coraz%C3%B3n%20Esmeralda/01.png"
-        },
-        {
-          "type": "image",
-          "name": "02",
-          "src": "/images/Dijes/Dije%20Coraz%C3%B3n%20Esmeralda/02.png"
-        }
-      ],
-      "metadata": {
-        "price": 109900,
-        "originalPrice": 109900
-      }
-    },
     "Dijes/Dije Corona R": {
       "name": "Dije Corona R",
       "subcategories": [],
@@ -6280,6 +5883,7 @@
         }
       ],
       "metadata": {
+        "isHiden": true,
         "price": 129900,
         "originalPrice": 129900
       }
@@ -6357,26 +5961,6 @@
       "metadata": {
         "price": 99900,
         "originalPrice": 99900
-      }
-    },
-    "Dijes/Dije Cruz 003": {
-      "name": "Dije Cruz 003",
-      "subcategories": [],
-      "images": [
-        {
-          "type": "image",
-          "name": "01",
-          "src": "/images/Dijes/Dije%20Cruz%20003/01.jpg"
-        },
-        {
-          "type": "image",
-          "name": "02",
-          "src": "/images/Dijes/Dije%20Cruz%20003/02.jpg"
-        }
-      ],
-      "metadata": {
-        "price": 109900,
-        "originalPrice": 109900
       }
     },
     "Dijes/Dije Cruz 004": {
@@ -7798,17 +7382,6 @@
         },
         {
           "type": "category",
-          "name": "Dije Corazón Esmeralda",
-          "slug": "Dije Corazón Esmeralda",
-          "count": 2,
-          "preview": "/images/Dijes/Dije%20Coraz%C3%B3n%20Esmeralda/01.png",
-          "metadata": {
-            "price": 109900,
-            "originalPrice": 109900
-          }
-        },
-        {
-          "type": "category",
           "name": "Dije Corona R",
           "slug": "Dije Corona R",
           "count": 2,
@@ -7825,6 +7398,7 @@
           "count": 1,
           "preview": "/images/Dijes/Dije%20Cristo/01.jpg",
           "metadata": {
+            "isHiden": true,
             "price": 129900,
             "originalPrice": 129900
           }
@@ -7871,17 +7445,6 @@
           "metadata": {
             "price": 99900,
             "originalPrice": 99900
-          }
-        },
-        {
-          "type": "category",
-          "name": "Dije Cruz 003",
-          "slug": "Dije Cruz 003",
-          "count": 2,
-          "preview": "/images/Dijes/Dije%20Cruz%20003/01.jpg",
-          "metadata": {
-            "price": 109900,
-            "originalPrice": 109900
           }
         },
         {
