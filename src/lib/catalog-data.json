@@ -3,7 +3,7 @@
     {
       "name": "-Hombre-",
       "slug": "-Hombre-",
-      "imageCount": 102,
+      "imageCount": 100,
       "previewImage": "/images/-Hombre-/Cadenas%20de%20Hombre/-Cadena%20Cartier%20Hombre/01.jpg"
     },
     {
@@ -21,7 +21,7 @@
     {
       "name": "Aretes",
       "slug": "Aretes",
-      "imageCount": 16,
+      "imageCount": 12,
       "previewImage": "/images/Aretes/Aretes%20CH%20-%20Ref34/01.jpg"
     },
     {
@@ -438,31 +438,6 @@
           "type": "image",
           "name": "02",
           "src": "/images/-Hombre-/Cadenas%20de%20Hombre/Cadena%20Grabada%20Hombre/02.jpg"
-        }
-      ],
-      "metadata": {
-        "originalPrice": 239900,
-        "variants": [
-          {
-            "label": "6mm/65cm",
-            "price": 239900
-          }
-        ]
-      }
-    },
-    "-Hombre-/Cadenas de Hombre/Cadena Grano de Café Hombre": {
-      "name": "Cadena Grano de Café Hombre",
-      "subcategories": [],
-      "images": [
-        {
-          "type": "image",
-          "name": "01",
-          "src": "/images/-Hombre-/Cadenas%20de%20Hombre/Cadena%20Grano%20de%20Caf%C3%A9%20Hombre/01.jpg"
-        },
-        {
-          "type": "image",
-          "name": "02",
-          "src": "/images/-Hombre-/Cadenas%20de%20Hombre/Cadena%20Grano%20de%20Caf%C3%A9%20Hombre/02.jpg"
         }
       ],
       "metadata": {
@@ -1161,22 +1136,6 @@
           "slug": "Cadena Grabada Hombre",
           "count": 2,
           "preview": "/images/-Hombre-/Cadenas%20de%20Hombre/Cadena%20Grabada%20Hombre/01.png",
-          "metadata": {
-            "originalPrice": 239900,
-            "variants": [
-              {
-                "label": "6mm/65cm",
-                "price": 239900
-              }
-            ]
-          }
-        },
-        {
-          "type": "category",
-          "name": "Cadena Grano de Café Hombre",
-          "slug": "Cadena Grano de Café Hombre",
-          "count": 2,
-          "preview": "/images/-Hombre-/Cadenas%20de%20Hombre/Cadena%20Grano%20de%20Caf%C3%A9%20Hombre/01.jpg",
           "metadata": {
             "originalPrice": 239900,
             "variants": [
@@ -2164,7 +2123,7 @@
           "type": "category",
           "name": "Cadenas de Hombre",
           "slug": "Cadenas de Hombre",
-          "count": 69,
+          "count": 67,
           "preview": "/images/-Hombre-/Cadenas%20de%20Hombre/-Cadena%20Cartier%20Hombre/01.jpg"
         },
         {
@@ -5248,36 +5207,6 @@
         "originalPrice": 119900
       }
     },
-    "Aretes/Aretes x 3 VC - Ref30": {
-      "name": "Aretes x 3 VC - Ref30",
-      "subcategories": [],
-      "images": [
-        {
-          "type": "image",
-          "name": "01",
-          "src": "/images/Aretes/Aretes%20x%203%20VC%20-%20Ref30/01.png"
-        },
-        {
-          "type": "image",
-          "name": "02",
-          "src": "/images/Aretes/Aretes%20x%203%20VC%20-%20Ref30/02.jpg"
-        },
-        {
-          "type": "image",
-          "name": "03",
-          "src": "/images/Aretes/Aretes%20x%203%20VC%20-%20Ref30/03.jpg"
-        },
-        {
-          "type": "image",
-          "name": "04",
-          "src": "/images/Aretes/Aretes%20x%203%20VC%20-%20Ref30/04.jpg"
-        }
-      ],
-      "metadata": {
-        "price": 119900,
-        "originalPrice": 119900
-      }
-    },
     "Aretes": {
       "name": "Aretes",
       "subcategories": [
@@ -5342,17 +5271,6 @@
           "slug": "Aretes x 3 LV - Ref49",
           "count": 2,
           "preview": "/images/Aretes/Aretes%20x%203%20LV%20-%20Ref49/01.jpg",
-          "metadata": {
-            "price": 119900,
-            "originalPrice": 119900
-          }
-        },
-        {
-          "type": "category",
-          "name": "Aretes x 3 VC - Ref30",
-          "slug": "Aretes x 3 VC - Ref30",
-          "count": 4,
-          "preview": "/images/Aretes/Aretes%20x%203%20VC%20-%20Ref30/01.png",
           "metadata": {
             "price": 119900,
             "originalPrice": 119900
