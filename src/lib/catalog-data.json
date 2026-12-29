@@ -9,7 +9,7 @@
     {
       "name": "-Mujer-",
       "slug": "-Mujer-",
-      "imageCount": 128,
+      "imageCount": 126,
       "previewImage": "/images/-Mujer-/Cadenas%20de%20Mujer/Cadena%20Ancla%20Mujer/02.jpg"
     },
     {
@@ -2999,31 +2999,6 @@
         ]
       }
     },
-    "-Mujer-/Cadenas de Mujer/Cadena Átomo Mujer 1 mm": {
-      "name": "Cadena Átomo Mujer 1 mm",
-      "subcategories": [],
-      "images": [
-        {
-          "type": "image",
-          "name": "01",
-          "src": "/images/-Mujer-/Cadenas%20de%20Mujer/Cadena%20%C3%81tomo%20Mujer%201%20mm/01.png"
-        },
-        {
-          "type": "image",
-          "name": "02",
-          "src": "/images/-Mujer-/Cadenas%20de%20Mujer/Cadena%20%C3%81tomo%20Mujer%201%20mm/02.png"
-        }
-      ],
-      "metadata": {
-        "originalPrice": 129900,
-        "variants": [
-          {
-            "label": "1mm/45cm",
-            "price": 129900
-          }
-        ]
-      }
-    },
     "-Mujer-/Cadenas de Mujer": {
       "name": "Cadenas de Mujer",
       "subcategories": [
@@ -3579,22 +3554,6 @@
             "variants": [
               {
                 "label": "2mm/45cm",
-                "price": 129900
-              }
-            ]
-          }
-        },
-        {
-          "type": "category",
-          "name": "Cadena Átomo Mujer 1 mm",
-          "slug": "Cadena Átomo Mujer 1 mm",
-          "count": 2,
-          "preview": "/images/-Mujer-/Cadenas%20de%20Mujer/Cadena%20%C3%81tomo%20Mujer%201%20mm/01.png",
-          "metadata": {
-            "originalPrice": 129900,
-            "variants": [
-              {
-                "label": "1mm/45cm",
                 "price": 129900
               }
             ]
@@ -4764,7 +4723,7 @@
           "type": "category",
           "name": "Cadenas de Mujer",
           "slug": "Cadenas de Mujer",
-          "count": 70,
+          "count": 68,
           "preview": "/images/-Mujer-/Cadenas%20de%20Mujer/Cadena%20Ancla%20Mujer/02.jpg"
         },
         {
